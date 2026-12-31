@@ -1,29 +1,477 @@
 {
-  "updated_at": "2026-12-31T09:14:21.471768+00:00",
+  "updated_at": "2026-12-31T17:23:42.701399+00:00",
   "items": [
     {
-      "source": "Nettavisen",
+      "source": "Dagbladet",
       "cat": "news",
-      "title": "I samtaler med Putin: Kan få Europas vanskeligste jobb",
-      "link": "https://www.nettavisen.no/nyheter/professor-tror-alexander-stubb-kan-representere-europa-i-fredsforhandlinger-med-russland/s/80-95-379371",
-      "pubDate": "2026-12-31T09:04:44+00:00",
-      "image": "http://g.api.no/obscura/API/image/r1/cue/tr_1920x1332_l_f/1798708434552/nettav/2026/12/31/6/cueres_scp-mangler_navn_elhxxl3vzKk.jpg"
+      "title": "Den lille flekken ble et mareritt",
+      "link": "https://www.dagbladet.no/nyheter/advarer-etter-mareritt-tenk-dere-om/85600858",
+      "pubDate": "2026-12-31T17:17:05+00:00",
+      "image": "https://www.dagbladet.no/images/85600955.webp?imageId=85600955&x=15.14&y=16.39&cropw=72.90&croph=75.44&heightx=46.37&heighty=0.00&heightw=28.57&heighth=100.00&width=1058&height=478&format=jpg"
+    },
+    {
+      "source": "Nettavisen Sport",
+      "cat": "sport",
+      "title": "Lindvik imponerte igjen",
+      "link": "https://www.nettavisen.no/sport/marius-lindvik-imponerte-i-garmisch/s/80-95-380466",
+      "pubDate": "2026-12-31T17:05:45+00:00",
+      "image": "http://g.api.no/obscura/API/image/r1/cue/tr_1920x1332_l_f/1798737725451/nettav/2026/12/31/17/+NTB.bin"
     },
     {
       "source": "Nettavisen",
       "cat": "news",
-      "title": "Her klikker det for bussjåføren",
-      "link": "https://www.nettavisen.no/nyheter/her-klikker-det-for-bussjaforen/v/80-95-379659",
-      "pubDate": "2026-12-31T08:46:29+00:00",
-      "image": "http://g.api.no/obscura/API/image/r1/cue/tr_1920x1332_l_f/1798708434552/nettav/2026/12/31/8/Bussja%CC%8Af%C3%B8r.jpg"
+      "title": "Maria (24) ble skutt: – Jeg skjønte ingenting",
+      "link": "https://www.nettavisen.no/nyheter/maria-24-ble-skutt-jeg-skjonte-ingenting/f/80-95-374569",
+      "pubDate": "2026-12-31T16:49:30+00:00",
+      "image": "http://g.api.no/obscura/API/image/r1/cue/tr_1920x1332_l_f/1798737739895/nettav/2026/12/29/11/Maria_Christensen__3_av_6_.jpg"
+    },
+    {
+      "source": "Nettavisen",
+      "cat": "news",
+      "title": "Landsbyen kan ha ligget begravd i flere dager",
+      "link": "https://www.nettavisen.no/nyheter/video-skal-vise-redningsarbeidet-og-snoskredet-i-kashmir/v/80-95-380409",
+      "pubDate": "2026-12-31T16:45:06+00:00",
+      "image": "http://g.api.no/obscura/API/image/r1/cue/tr_1920x1332_l_f/1798737739895/nettav/2026/12/31/16/bredde+sn%C3%B8skred.jpg"
+    },
+    {
+      "source": "Dagbladet",
+      "cat": "news",
+      "title": "Året da alt raknet",
+      "link": "https://www.dagbladet.no/kjendis/litt-av-et-skandalear/85478127",
+      "pubDate": "2026-12-31T16:43:22+00:00",
+      "image": "https://www.dagbladet.no/images/85606854.webp?imageId=85606854&width=1058&height=478&format=jpg"
     },
     {
       "source": "TV 2",
       "cat": "news",
-      "title": "Kvinne i 90-årene kritisk skadet etter voldshendelse på sykehjem i Bergen",
+      "title": "Vil bytte ut Sølvguttene på julaften",
+      "link": "https://www.tv2.no/a/19574312",
+      "pubDate": "2026-12-31T16:27:01+00:00",
+      "image": "https://www.cdn.tv2.no/images/?imageId=19574479&panox=0&panoy=7.75&panow=100&panoh=84.51&heighty=7.75&heightx=0&heightw=100&heighth=84.51&width=480"
+    },
+    {
+      "source": "TV 2",
+      "cat": "news",
+      "title": "Evakuert: Får ikke flytte hjem før neste år",
+      "link": "https://www.tv2.no/a/19575339",
+      "pubDate": "2026-12-31T16:23:36+00:00",
+      "image": "https://www.cdn.tv2.no/images/?imageId=19575350&panow=100&panoh=88.95&panoy=11.05&panox=0&heighty=11.05&heightx=0&heightw=100&heighth=88.95&width=480"
+    },
+    {
+      "source": "Dagbladet",
+      "cat": "news",
+      "title": "- Han var ikke glad",
+      "link": "https://www.dagbladet.no/sport/beckham-episode-han-var-ikke-glad/85606325",
+      "pubDate": "2026-12-31T16:22:49+00:00",
+      "image": "https://www.dagbladet.no/images/85606759.webp?imageId=85606759&x=0.00&y=37.61&cropw=100.00&croph=22.05&heightx=23.82&heighty=23.50&heightw=64.00&heighth=47.62&width=1058&height=478&format=jpg"
+    },
+    {
+      "source": "Dagbladet",
+      "cat": "news",
+      "title": "Endret seg etter Dagblad-avsløring",
+      "link": "https://www.dagbladet.no/nyheter/den-grove-kriminaliteten-har-gatt-ned/85597977",
+      "pubDate": "2026-12-31T16:22:26+00:00",
+      "image": "https://www.dagbladet.no/images/85598220.webp?imageId=85598220&x=0.00&y=0.00&cropw=100.00&croph=100.00&heightx=0.00&heighty=0.00&heightw=100.00&heighth=100.00&width=1058&height=478&format=jpg"
+    },
+    {
+      "source": "Nettavisen",
+      "cat": "news",
+      "title": "Norge får formannsskapet i OSSE",
+      "link": "https://www.nettavisen.no/nyheter/norge-far-formannsskapet-i-osse/s/80-95-380418",
+      "pubDate": "2026-12-31T16:12:36+00:00",
+      "image": "http://g.api.no/obscura/API/image/r1/cue/tr_1920x1332_l_f/1798737739895/nettav/2026/12/28/13/NTB_0Jl6-FX_NAk.jpg"
+    },
+    {
+      "source": "TV 2",
+      "cat": "news",
+      "title": "Norge får nøkkelrolle",
+      "link": "https://www.tv2.no/a/19544521",
+      "pubDate": "2026-12-31T16:05:25+00:00",
+      "image": "https://www.cdn.tv2.no/images/?imageId=19545773&panow=92.39&panoh=100&panoy=0&panox=0&heighty=0&heightx=0&heightw=92.39&heighth=100&width=480"
+    },
+    {
+      "source": "Nettavisen Sport",
+      "cat": "sport",
+      "title": "Johaug: – Den mest tragiske måten å feire på",
+      "link": "https://www.nettavisen.no/sport/tour-de-ski-utoverne-pekes-ut-av-therese-johaug-den-mest-tragiske-maten-a-feire-pa/s/80-95-380187",
+      "pubDate": "2026-12-31T16:05:04+00:00",
+      "image": "http://g.api.no/obscura/API/image/r1/cue/tr_1920x1332_l_f/1798737725451/nettav/2026/12/31/12/Johaug0.jpg"
+    },
+    {
+      "source": "TV 2 Sport",
+      "cat": "sport",
+      "title": "– Visste ikke om jeg hadde inntekt",
+      "link": "https://www.tv2.no/a/19539461",
+      "pubDate": "2026-12-31T16:04:56+00:00",
+      "image": "https://www.cdn.tv2.no/images/?imageId=19540088&panow=100&panoh=35.83&panoy=31.25&panox=0&width=480"
+    },
+    {
+      "source": "Nettavisen Sport",
+      "cat": "sport",
+      "title": "Strøm vant nyttårshopprennet",
+      "link": "https://www.nettavisen.no/sport/anna-odine-strom-vant-nyttarshopprennet/s/80-95-380322",
+      "pubDate": "2026-12-31T15:18:18+00:00",
+      "image": "http://g.api.no/obscura/API/image/r1/cue/tr_1920x1332_l_f/1798737725451/nettav/2026/12/31/15/QNtI3RsTGDc.jpg"
+    },
+    {
+      "source": "TV 2 Sport",
+      "cat": "sport",
+      "title": "Anna Odine Strøm vant i Garmisch – Kvandal mistet ledelsen i hoppuka",
+      "link": "https://www.tv2.no/a/19575265",
+      "pubDate": "2026-12-31T15:11:17+00:00",
+      "image": "https://www.cdn.tv2.no/images/?imageId=19575260&panoy=5.28&panox=0&panow=100&panoh=71.67&width=480"
+    },
+    {
+      "source": "Dagbladet",
+      "cat": "news",
+      "title": "Vil ha Norge som vert for Trump",
+      "link": "https://www.dagbladet.no/nyheter/vil-ha-norge-i-nokkelrolle/85606169",
+      "pubDate": "2026-12-31T15:08:18+00:00",
+      "image": "https://www.dagbladet.no/images/85602574.webp?imageId=85602574&width=1058&height=478&format=jpg"
+    },
+    {
+      "source": "Nettavisen",
+      "cat": "news",
+      "title": "Billettkontrollør truet med kniv på buss i Lørenskog",
+      "link": "https://www.nettavisen.no/nyheter/billettkontrollor-truet-med-kniv-pa-buss-i-lorenskog/s/80-95-380319",
+      "pubDate": "2026-12-31T15:06:49+00:00",
+      "image": ""
+    },
+    {
+      "source": "Nettavisen",
+      "cat": "news",
+      "title": "Inga Strümke med advarsel om Røkkes gigantiske datasenter",
+      "link": "https://www.nettavisen.no/nyheter/inga-str-mke-med-advarsel-om-rokkes-gigantiske-datasenter/s/80-95-379785",
+      "pubDate": "2026-12-31T14:54:15+00:00",
+      "image": "http://g.api.no/obscura/API/image/r1/cue/tr_1920x1332_l_f/1798737739896/nettav/2026/12/31/8/NTB_5JrYOAbQ2Oo.jpg"
+    },
+    {
+      "source": "Nettavisen",
+      "cat": "news",
+      "title": "Over 100 personer møtte opp til nyttårsbad",
+      "link": "https://www.nettavisen.no/video/se-video-over-100-trosset-kulda-under-nyttarsbadet-pa-sjobadet/v/80-95-380304",
+      "pubDate": "2026-12-31T14:50:50+00:00",
+      "image": "http://g.api.no/obscura/API/image/r1/cue/tr_1920x1332_l_f/1798737739896/nettav/2026/12/31/14/bredde+nytta%CC%8Arsbad.jpg"
+    },
+    {
+      "source": "Nettavisen",
+      "cat": "news",
+      "title": "Russiske gasskip samler seg utenfor norskekysten før EU-forbud",
+      "link": "https://www.nettavisen.no/nyheter/russiske-gasskip-utenfor-norskekysten-for-eu-forbud-putins-flaggskipprosjekt-er-i-alvorlig-fare/s/80-95-379470",
+      "pubDate": "2026-12-31T14:50:33+00:00",
+      "image": "http://g.api.no/obscura/API/image/r1/cue/tr_1920x1332_l_f/1798737739896/nettav/2026/12/31/8/lhtcOnOFN3Y.jpg"
+    },
+    {
+      "source": "Nettavisen",
+      "cat": "news",
+      "title": "Uvanlig fyrverkeri-tilbud: – Pengene tilbake",
+      "link": "https://www.nettavisen.no/nyheter/fyrverkeri-selger-med-uvanlig-tilbud/s/80-95-379776",
+      "pubDate": "2026-12-31T14:50:04+00:00",
+      "image": "http://g.api.no/obscura/API/image/r1/cue/tr_1920x1332_l_f/1798737739896/nettav/2026/12/31/8/VM_L5139.jpg"
+    },
+    {
+      "source": "TV 2",
+      "cat": "news",
+      "title": "Amerikansk sikkerhetsorgan med ny advarsel: «De mest sårbare»",
+      "link": "https://www.tv2.no/a/19574918",
+      "pubDate": "2026-12-31T14:48:31+00:00",
+      "image": "https://www.cdn.tv2.no/images/?imageId=19503792&width=480"
+    },
+    {
+      "source": "E24",
+      "cat": "money",
+      "title": "Lave forventninger",
+      "link": "https://e24.no/norsk-oekonomi/i/kM35lA/lave-forventninger?utm_medium=rss",
+      "pubDate": "2026-12-31T14:43:05+00:00",
+      "image": "https://akamai.vgc.no/v2/images/2e9308a6-6a25-3075-a5f0-cd26f55b7798?format=auto&w=1000&s=17ad237c42ace3f031b674e2faa83a428d77dcae"
+    },
+    {
+      "source": "E24",
+      "cat": "money",
+      "title": "Årets siste handelsdag på Wall Street – rykker nedover",
+      "link": "https://e24.no/boers-og-finans/i/j3zowo/aarets-siste-handelsdag-paa-wall-street-rykker-nedover-fra-start?utm_medium=rss",
+      "pubDate": "2026-12-31T14:30:58+00:00",
+      "image": "https://akamai.vgc.no/v2/images/0047b719-e926-3124-8b30-74251e99f4c9?format=auto&w=1000&s=4a932922d3a397cfaca03b221ae15f7593378282"
+    },
+    {
+      "source": "Nettavisen",
+      "cat": "news",
+      "title": "Person til sykehus etter snøscooterulykke i Røros",
+      "link": "https://www.nettavisen.no/nyheter/person-til-sykehus-etter-snoscooterulykke-i-roros-kommune/s/80-95-380292",
+      "pubDate": "2026-12-31T14:30:31+00:00",
+      "image": ""
+    },
+    {
+      "source": "Nettavisen",
+      "cat": "news",
+      "title": "Øyelegen med nyttårsbønn: – Vær edru",
+      "link": "https://www.nettavisen.no/nyheter/oyelegen-med-nyttarsbonn-var-edru-nar-du-handterer-fyrverkeri/s/80-95-374866",
+      "pubDate": "2026-12-31T14:28:02+00:00",
+      "image": "http://g.api.no/obscura/API/image/r1/cue/tr_1920x1332_l_f/1798737739896/nettav/2026/12/29/11/Design+uten+navn.png"
+    },
+    {
+      "source": "TV 2",
+      "cat": "news",
+      "title": "Mener Trump sender nye «urovekkende» signaler",
+      "link": "https://www.tv2.no/a/19568452",
+      "pubDate": "2026-12-31T14:26:32+00:00",
+      "image": "https://www.cdn.tv2.no/images/?imageId=19573308&panox=0&panow=89.82&panoh=100&panoy=0&heighty=0&heightx=0&heightw=89.82&heighth=100&width=480"
+    },
+    {
+      "source": "Nettavisen",
+      "cat": "news",
+      "title": "Opposisjonsleder på Cuba løslatt",
+      "link": "https://www.nettavisen.no/nyheter/opposisjonsleder-pa-cuba-loslatt/s/80-95-380283",
+      "pubDate": "2026-12-31T14:19:18+00:00",
+      "image": "http://g.api.no/obscura/API/image/r1/cue/tr_1920x1332_l_f/1798737739896/nettav/2026/12/31/14/+NTB_1.bin"
+    },
+    {
+      "source": "NRK",
+      "cat": "news",
+      "title": "Mann flys til sykehus etter snøscooterulykke på Røros",
+      "link": "https://www.nrk.no/nyheter/mann-flys-til-sykehus-etter-snoscooterulykke-pa-roros-1.18099147",
+      "pubDate": "2026-12-31T14:14:24+00:00",
+      "image": ""
+    },
+    {
+      "source": "Nettavisen Sport",
+      "cat": "sport",
+      "title": "Endrer starttidspunkt i Tour de Ski",
+      "link": "https://www.nettavisen.no/sport/endrer-starttidspunkt-i-tour-de-ski/s/80-95-380259",
+      "pubDate": "2026-12-31T14:03:52+00:00",
+      "image": "http://g.api.no/obscura/API/image/r1/cue/tr_1920x1332_l_f/1798737725451/nettav/2026/12/31/14/81oG6yaHLi8.jpg"
+    },
+    {
+      "source": "Nettavisen",
+      "cat": "news",
+      "title": "Riksadvokaten anker straffen etter dobbeltdrapet i Gjerdrum",
+      "link": "https://www.nettavisen.no/nyheter/riksadvokaten-anker-straffen-etter-dobbeltdrapet-i-gjerdrum/s/80-95-380253",
+      "pubDate": "2026-12-31T14:03:03+00:00",
+      "image": "http://g.api.no/obscura/API/image/r1/cue/tr_1920x1332_l_f/1798737739896/nettav/2026/12/31/14/+NTB.bin"
+    },
+    {
+      "source": "TV 2 Sport",
+      "cat": "sport",
+      "title": "Røper julegave fra Beckham",
+      "link": "https://www.tv2.no/a/19574951",
+      "pubDate": "2026-12-31T13:51:38+00:00",
+      "image": "https://www.cdn.tv2.no/images/?imageId=19574984&panoy=10.83&panox=0&panow=100&panoh=71.67&heighty=0&heightw=41.43&heighth=100&heightx=43.95&width=480"
+    },
+    {
+      "source": "Dagbladet",
+      "cat": "news",
+      "title": "Klagestorm etter NRK-program",
+      "link": "https://www.dagbladet.no/kjendis/fatt-naermere-100-klager/85606088",
+      "pubDate": "2026-12-31T13:44:26+00:00",
+      "image": "https://www.dagbladet.no/images/85606518.webp?imageId=85606518&x=0.00&y=0.00&cropw=100.00&croph=100.00&heightx=0.00&heighty=0.00&heightw=100.00&heighth=100.00&width=1058&height=478&format=jpg"
+    },
+    {
+      "source": "NRK",
+      "cat": "news",
+      "title": "Barn skal være drept av russisk angrep i Kharkiv",
+      "link": "https://www.nrk.no/nyheter/barn-skal-vaere-drept-av-russisk-angrep-i-kharkiv-1.18099144",
+      "pubDate": "2026-12-31T13:34:19+00:00",
+      "image": ""
+    },
+    {
+      "source": "Nettavisen",
+      "cat": "news",
+      "title": "Ukrainske flyktninger kommer raskere i jobb enn andre flyktninger",
+      "link": "https://www.nettavisen.no/nyheter/ukrainske-flyktninger-kommer-raskere-i-jobb-enn-andre-flyktninger/s/80-95-380235",
+      "pubDate": "2026-12-31T13:26:36+00:00",
+      "image": "http://g.api.no/obscura/API/image/r1/cue/tr_1920x1332_l_f/1798737739897/nettav/2026/12/31/13/Nord-Norge+viser+igjen+vei.+Der+kommune%2C+nringsliv+og+Nav+jobber+tett+sammen%2C+kommer+folk+raskere"
+    },
+    {
+      "source": "Nettavisen",
+      "cat": "news",
+      "title": "Skal du finne kjærligheten i 2027?",
+      "link": "https://www.nettavisen.no/nyheter/skal-du-finne-kjarligheten-i-2027-nettavisen-sjekker-den-virale-drue-myten-for-nyttarsaften/v/80-95-375487",
+      "pubDate": "2026-12-31T13:07:08+00:00",
+      "image": "http://g.api.no/obscura/API/image/r1/cue/tr_1920x1332_l_f/1798737739897/nettav/2026/12/29/13/grab+h%C3%B8yde+druer.jpg"
+    },
+    {
+      "source": "Nettavisen",
+      "cat": "news",
+      "title": "Russisk missil: Hadde kurs mot Sverige",
+      "link": "https://www.nettavisen.no/nyheter/russisk-missil-var-pa-vei-mot-sverige-ville-skutt-det-ned/s/80-95-380193",
+      "pubDate": "2026-12-31T12:55:12+00:00",
+      "image": "http://g.api.no/obscura/API/image/r1/cue/tr_1920x1332_l_f/1798737739897/nettav/2026/12/31/12/NTB_Fg7VeBRFEzk.jpg"
+    },
+    {
+      "source": "TV 2 Sport",
+      "cat": "sport",
+      "title": "Politiet til TV 2: Derfor stoppet de VIF-bussen",
+      "link": "https://www.tv2.no/a/19574635",
+      "pubDate": "2026-12-31T12:26:41+00:00",
+      "image": "https://www.cdn.tv2.no/images/?imageId=18764619&panoh=71.67&panoy=28.33&panox=0&panow=100&heightw=41.43&heighth=100&heighty=0&heightx=21.02&width=480"
+    },
+    {
+      "source": "E24",
+      "cat": "money",
+      "title": "Klæbo sikrer avtale med Salmar",
+      "link": "https://e24.no/hav-og-sjoemat/i/vkO0kL/klaebo-sikrer-avtale-med-salmar?utm_medium=rss",
+      "pubDate": "2026-12-31T12:18:34+00:00",
+      "image": "https://akamai.vgc.no/v2/images/8200ab2a-5505-3251-9819-51b8054398fd?format=auto&w=1000&s=297ca83b693eedd4e5f5f9efd0d944fbcf3657a5"
+    },
+    {
+      "source": "TV 2",
+      "cat": "news",
+      "title": "Ekspert om CIA-lekkasjer: – Ikke overrasket",
+      "link": "https://www.tv2.no/a/19574663",
+      "pubDate": "2026-12-31T12:12:21+00:00",
+      "image": "https://www.cdn.tv2.no/images/?imageId=19574670&heightx=35.67&heightw=41.43&heighth=100&heighty=0&width=480"
+    },
+    {
+      "source": "Dagbladet",
+      "cat": "news",
+      "title": "Norsk jubeldag: Tyskland måper",
+      "link": "https://www.dagbladet.no/sport/vaertrobbel-under-hoppuka-matte-utsette-kvalifisering/85606386",
+      "pubDate": "2026-12-31T12:03:20+00:00",
+      "image": "https://www.dagbladet.no/images/85606746.webp?imageId=85606746&width=1058&height=478&format=jpg"
+    },
+    {
+      "source": "Dagbladet",
+      "cat": "news",
+      "title": "Nye detaljer: - Var på vei mot Sverige",
+      "link": "https://www.dagbladet.no/nyheter/putin-utspill-vekker-atomfrykt/85605853",
+      "pubDate": "2026-12-31T12:02:23+00:00",
+      "image": "https://www.dagbladet.no/images/84728547.webp?imageId=84728547&width=1058&height=478&format=jpg"
+    },
+    {
+      "source": "TV 2",
+      "cat": "news",
+      "title": "Planlegger du dette, bør du revurdere",
+      "link": "https://www.tv2.no/a/19574708",
+      "pubDate": "2026-12-31T11:48:48+00:00",
+      "image": "https://www.cdn.tv2.no/images/?imageId=14463272&width=480"
+    },
+    {
+      "source": "Nettavisen Sport",
+      "cat": "sport",
+      "title": "Fikk fyken etter sex-anklager: Spås ny toppjobb",
+      "link": "https://www.nettavisen.no/sport/fikk-fyken-etter-sex-anklager-spas-ny-toppjobb/s/80-95-378102",
+      "pubDate": "2026-12-31T11:36:21+00:00",
+      "image": "http://g.api.no/obscura/API/image/r1/cue/tr_1920x1332_l_f/1798737725451/nettav/2026/12/30/12/horner.jpg"
+    },
+    {
+      "source": "TV 2",
+      "cat": "news",
+      "title": "Dette gikk du (kanskje) glipp av i 2026",
+      "link": "https://www.tv2.no/a/19514130",
+      "pubDate": "2026-12-31T11:31:49+00:00",
+      "image": "https://www.cdn.tv2.no/images/?imageId=19535573&panow=100&panoh=94.63&panoy=2.68&panox=0&heighty=2.68&heightx=0&heightw=100&heighth=94.63&width=480"
+    },
+    {
+      "source": "Dagbladet",
+      "cat": "news",
+      "title": "Drapsforsøk på sykehjem: - For tidlig å si noe om motiv",
+      "link": "https://www.dagbladet.no/nyheter/siktet-for-drapsforsok-pa-sykehjem/85606295",
+      "pubDate": "2026-12-31T11:16:53+00:00",
+      "image": "https://www.dagbladet.no/images/85606301.webp?imageId=85606301&x=0.00&y=0.00&cropw=100.00&croph=100.00&heightx=0.00&heighty=0.00&heightw=100.00&heighth=100.00&width=1058&height=478&format=jpg"
+    },
+    {
+      "source": "Dagbladet",
+      "cat": "news",
+      "title": "Trump-forbud: Kina raser",
+      "link": "https://www.dagbladet.no/nyheter/kina-svaert-kritisk-til-bilforbud-i-usa/85605996",
+      "pubDate": "2026-12-31T10:56:44+00:00",
+      "image": "https://www.dagbladet.no/images/85606331.webp?imageId=85606331&width=1058&height=478&format=jpg"
+    },
+    {
+      "source": "Dagbladet",
+      "cat": "news",
+      "title": "Byttet hotell: - Katastrofe",
+      "link": "https://www.dagbladet.no/sport/byttet-hotell-katastrofe/85604900",
+      "pubDate": "2026-12-31T10:44:46+00:00",
+      "image": "https://www.dagbladet.no/images/85604910.webp?imageId=85604910&x=0.00&y=0.00&cropw=100.00&croph=100.00&heightx=0.00&heighty=0.00&heightw=100.00&heighth=100.00&width=1058&height=478&format=jpg"
+    },
+    {
+      "source": "Dagbladet",
+      "cat": "news",
+      "title": "Alvorlig ulykke: - Blødde som en gris",
+      "link": "https://www.dagbladet.no/kjendis/alvorlig-ulykke-blodde-som-en-gris/85599693",
+      "pubDate": "2026-12-31T10:43:23+00:00",
+      "image": "https://www.dagbladet.no/images/85601752.webp?imageId=85601752&x=0.00&y=0.00&cropw=100.00&croph=100.00&heightx=0.00&heighty=0.00&heightw=100.00&heighth=100.00&width=1058&height=478&format=jpg"
+    },
+    {
+      "source": "TV 2 Sport",
+      "cat": "sport",
+      "title": "Melder orkan: Starter tre timer tidligere",
+      "link": "https://www.tv2.no/a/19574645",
+      "pubDate": "2026-12-31T10:27:19+00:00",
+      "image": "https://www.cdn.tv2.no/images/?imageId=19574688&heighty=0&heightx=52.85&heightw=41.2&heighth=100&width=480"
+    },
+    {
+      "source": "NRK",
+      "cat": "news",
+      "title": "Ukraina og Russland har utvekslet 1400 krigsfanger",
+      "link": "https://www.nrk.no/nyheter/ukraina-og-russland-har-utvekslet-1400-krigsfanger-1.18099131",
+      "pubDate": "2026-12-31T10:00:40+00:00",
+      "image": ""
+    },
+    {
+      "source": "TV 2",
+      "cat": "news",
+      "title": "Jakkekaos på byen: – Vi lå der, alle mann",
+      "link": "https://www.tv2.no/a/19573426",
+      "pubDate": "2026-12-31T09:55:28+00:00",
+      "image": "https://www.cdn.tv2.no/images/?imageId=19573589&panow=100&panoy=0&panox=0&panoh=100&heightw=100&heighth=100&heightx=0&heighty=0&width=480"
+    },
+    {
+      "source": "TV 2",
+      "cat": "news",
+      "title": "Bønn til Eide: – Få ham hjem",
+      "link": "https://www.tv2.no/a/19553432",
+      "pubDate": "2026-12-31T09:55:17+00:00",
+      "image": "https://www.cdn.tv2.no/images/?imageId=19330544&panow=99.39&panoh=100&panoy=0&panox=0&heighty=0&heightx=0&heightw=99.39&heighth=100&width=480"
+    },
+    {
+      "source": "Dagbladet",
+      "cat": "news",
+      "title": "Orkanvarsel: Flyttes",
+      "link": "https://www.dagbladet.no/sport/fullt-snokaos-for-klaebo-og-tour-de-ski-stjernene/85606093",
+      "pubDate": "2026-12-31T09:39:18+00:00",
+      "image": "https://www.dagbladet.no/images/85606552.webp?imageId=85606552&width=1058&height=478&format=jpg"
+    },
+    {
+      "source": "Nettavisen Sport",
+      "cat": "sport",
+      "title": "Fullt snøkaos og kraftig vind truer Tour de Ski – FIS vurderer grep",
+      "link": "https://www.nettavisen.no/sport/fullt-snokaos-for-klabo-og-tour-de-ski-stjernene-dystre-utsikter/s/80-95-379890",
+      "pubDate": "2026-12-31T09:35:30+00:00",
+      "image": "http://g.api.no/obscura/API/image/r1/cue/tr_1920x1332_l_f/1798737725451/nettav/2026/12/31/9/v%C3%A6r+les+rousses+ntb.jpg"
+    },
+    {
+      "source": "Nettavisen Sport",
+      "cat": "sport",
+      "title": "Idrettsåret vi aldri glemmer – gullflom og fotballsuksess toppet alt",
+      "link": "https://www.nettavisen.no/sport/idrettsaret-vi-aldri-glemmer-gullflom-og-fotballsuksess-toppet-alt/s/80-95-379845",
+      "pubDate": "2026-12-31T09:28:25+00:00",
+      "image": "http://g.api.no/obscura/API/image/r1/cue/tr_1920x1332_l_f/1798737725452/nettav/2026/12/31/9/Kong+Harald+ble+rrt+av+fotballherrenes+VM.+Et+av+de+sterkeste+bildene+vi+husker+fra+idrettsret+202"
+    },
+    {
+      "source": "E24",
+      "cat": "money",
+      "title": "Årets dyreste boliger: Tre brødre kjøpte en hel øy",
+      "link": "https://e24.no/norsk-oekonomi/i/g3WwkL/aarets-dyreste-boliger-tre-broedre-kjoepte-en-hel-oey?utm_medium=rss",
+      "pubDate": "2026-12-31T09:19:29+00:00",
+      "image": "https://akamai.vgc.no/v2/images/877439e5-3bd4-3636-af9e-ae4bfc1c364f?format=auto&w=1000&s=6d7eb98e314ea402d98c62c8c3720ae02b3d46bf"
+    },
+    {
+      "source": "Nettavisen Sport",
+      "cat": "sport",
+      "title": "Dansk stjerne forlater kriserammede Györ på dagen",
+      "link": "https://www.nettavisen.no/sport/dansk-stjerne-forlater-kriserammede-gy-r-pa-dagen/s/80-95-379827",
+      "pubDate": "2026-12-31T09:16:31+00:00",
+      "image": "http://g.api.no/obscura/API/image/r1/cue/tr_1920x1332_l_f/1798737725452/nettav/2026/12/31/9/+NTB.bin"
+    },
+    {
+      "source": "TV 2",
+      "cat": "news",
+      "title": "Opplysninger til TV 2: Mener kvinne i 90-årene ble kvalt på sykehjem",
       "link": "https://www.tv2.no/a/19574482",
       "pubDate": "2026-12-31T08:44:50+00:00",
-      "image": "https://www.cdn.tv2.no/images/?imageId=19355161&panox=0&panoy=0&panow=91.54&panoh=100&heightx=0&heightw=91.54&heighth=100&heighty=0&width=480"
+      "image": "https://www.cdn.tv2.no/images/?imageId=19355161&panow=91.54&panoh=100&panoy=0&panox=0&heighty=0&heightx=0&heightw=91.54&heighth=100&width=480"
     },
     {
       "source": "NRK",
@@ -32,14 +480,6 @@
       "link": "https://www.nrk.no/nyheter/90-aring-kritisk-skadd-etter-angrep-pa-sykehjem-i-bergen-1.18099116",
       "pubDate": "2026-12-31T08:43:16+00:00",
       "image": ""
-    },
-    {
-      "source": "Nettavisen",
-      "cat": "news",
-      "title": "CIA motbeviser Trump-påstand",
-      "link": "https://www.nettavisen.no/nyheter/cia-motbeviser-trumps-pastand/s/80-95-379563",
-      "pubDate": "2026-12-31T08:17:59+00:00",
-      "image": "http://g.api.no/obscura/API/image/r1/cue/tr_1920x1332_l_f/1798708434552/nettav/2026/12/31/8/NTB_F8ultjeLNwU.jpg"
     },
     {
       "source": "TV 2",
@@ -56,30 +496,6 @@
       "link": "https://www.tv2.no/a/19574287",
       "pubDate": "2026-12-31T08:04:15+00:00",
       "image": "https://www.cdn.tv2.no/images/?imageId=19481754&panoh=100&panow=100&panox=0&panoy=0&heightw=40.95&heighth=100&heighty=0&heightx=35.33&width=480"
-    },
-    {
-      "source": "Nettavisen",
-      "cat": "news",
-      "title": "Vinmonopolet har solgt 3 millioner liter mindre i år",
-      "link": "https://www.nettavisen.no/nyheter/vinmonopolet-har-solgt-3-millioner-liter-mindre-i-ar-hosten-overrasket/s/80-95-379530",
-      "pubDate": "2026-12-31T07:58:20+00:00",
-      "image": "http://g.api.no/obscura/API/image/r1/cue/tr_1920x1332_l_f/1798708434553/nettav/2026/12/31/7/VM-festen+i+sommer+trekkes+fram+som+en+rsak+til+at+folk+handlet+mindre+p+polet%2C+og+heller+valgte.bin"
-    },
-    {
-      "source": "Nettavisen",
-      "cat": "news",
-      "title": "Stortingets visepresident om egne aksjekjøp: – Ikke problematisk",
-      "link": "https://www.nettavisen.no/nyheter/stortingets-visepresident-ove-trellevik-brot-rapporteringsfristen-for-aksjekjop-i-oppdrettsselskaper/s/80-95-379515",
-      "pubDate": "2026-12-31T07:52:03+00:00",
-      "image": "http://g.api.no/obscura/API/image/r1/cue/tr_1920x1332_l_f/1798708434553/nettav/2026/12/31/7/cueres_scp-mangler_navn_zNMeNnloops.jpg"
-    },
-    {
-      "source": "Nettavisen",
-      "cat": "news",
-      "title": "Snøskred i Kashmir: Minst 60 fryktes tapt",
-      "link": "https://www.nettavisen.no/nyheter/flere-titalls-mennesker-skal-vare-tatt-av-snoskred-i-kashmir/s/80-95-379506",
-      "pubDate": "2026-12-31T07:46:19+00:00",
-      "image": "http://g.api.no/obscura/API/image/r1/cue/tr_1920x1332_l_f/1798708434553/nettav/2026/12/31/7/cueres_scp-mangler_navn_1Fgc27-t_Xc.jpg"
     },
     {
       "source": "Dagbladet",
@@ -114,22 +530,6 @@
       "image": "https://www.cdn.tv2.no/images/?imageId=18325087&panox=0&panoy=2.66&panow=100&panoh=71.67&heightw=41.43&heighth=100&heighty=0&heightx=25.48&width=480"
     },
     {
-      "source": "Nettavisen",
-      "cat": "news",
-      "title": "Disse store byene arrangerer offentlig fyrverkeri",
-      "link": "https://www.nettavisen.no/nyheter/disse-store-byene-arrangerer-offentlig-fyrverkeri/s/80-95-379482",
-      "pubDate": "2026-12-31T07:36:27+00:00",
-      "image": "http://g.api.no/obscura/API/image/r1/cue/tr_1920x1332_l_f/1798708434554/nettav/2026/12/31/7/Raketter+over+Kristiansten+festning+i+Trondheim+nyttrsaften+2023+til+2024.+Ogs+i+kveld+og+natt+bli"
-    },
-    {
-      "source": "Nettavisen",
-      "cat": "news",
-      "title": "Slik hindrer du skader fra rakettoppskytingen",
-      "link": "https://www.nettavisen.no/nyheter/slik-hindrer-du-skader-fra-rakettoppskytingen/s/80-95-379428",
-      "pubDate": "2026-12-31T07:34:27+00:00",
-      "image": "http://g.api.no/obscura/API/image/r1/cue/tr_1920x1332_l_f/1798708434554/nettav/2026/12/31/7/Bde+den+som+tenner+p+fyrverkeriet+og+tilskuere+br+bruke+vernebriller%2C+iflge+overlege+Lasse+Mulst.bin"
-    },
-    {
       "source": "TV 2",
       "cat": "news",
       "title": "Svært glatte vegar – E39 har opna igjen etter trafikkuhell",
@@ -140,26 +540,10 @@
     {
       "source": "NRK",
       "cat": "news",
-      "title": "Minst 60 skal være tatt av skred i Kashmir",
-      "link": "https://www.nrk.no/nyheter/minst-60-skal-vaere-tatt-av-skred-i-kashmir-1.18099115",
+      "title": "Minst 65 skal være tatt av skred i Kashmir",
+      "link": "https://www.nrk.no/nyheter/minst-65-skal-vaere-tatt-av-skred-i-kashmir-1.18099115",
       "pubDate": "2026-12-31T07:33:07+00:00",
       "image": ""
-    },
-    {
-      "source": "Nettavisen",
-      "cat": "news",
-      "title": "Trump forbyr kinesiske biler",
-      "link": "https://www.nettavisen.no/nyheter/trump-forbyr-kinesiske-biler/s/80-95-379449",
-      "pubDate": "2026-12-31T07:33:00+00:00",
-      "image": "http://g.api.no/obscura/API/image/r1/cue/tr_1920x1332_l_f/1798708434554/nettav/2026/12/31/7/NTB_MRMZn1n75L8.jpg"
-    },
-    {
-      "source": "Nettavisen",
-      "cat": "news",
-      "title": "Såpeglatte veier i Vestland – vogntog sperrer E39",
-      "link": "https://www.nettavisen.no/nyheter/sapeglatte-veier-i-vestland-vogntog-sperrer-e39/s/80-95-379473",
-      "pubDate": "2026-12-31T07:30:45+00:00",
-      "image": "http://g.api.no/obscura/API/image/r1/cue/tr_1920x1332_l_f/1798708434554/nettav/2026/12/31/7/3538_sladdet+%281%29.jpg"
     },
     {
       "source": "Nettavisen Sport",
@@ -167,7 +551,7 @@
       "title": "Reagerer kraftig: – Uforståelig",
       "link": "https://www.nettavisen.no/sport/ernst-a-lersveen-raser-uforstaelig/s/80-95-374656",
       "pubDate": "2026-12-31T07:12:43+00:00",
-      "image": "http://g.api.no/obscura/API/image/r1/cue/tr_1920x1332_l_f/1798708402777/nettav/2026/12/29/14/5_95_1430501_23_11_02_Ernst_Lersveen_1_3+%281%29.jpg"
+      "image": "http://g.api.no/obscura/API/image/r1/cue/tr_1920x1332_l_f/1798737725452/nettav/2026/12/29/14/5_95_1430501_23_11_02_Ernst_Lersveen_1_3+%281%29.jpg"
     },
     {
       "source": "Dagbladet",
@@ -186,36 +570,12 @@
       "image": "https://www.cdn.tv2.no/images/?imageId=19573706&panoy=0&panox=0&panow=100&panoh=63.55&heightx=0&heighty=0&heightw=46.67&heighth=100&width=480"
     },
     {
-      "source": "Nettavisen",
-      "cat": "news",
-      "title": "Slår alarm om Pete Hegseth: – En trussel",
-      "link": "https://www.nettavisen.no/nyheter/tucker-carlson-anklager-pete-hegseth-for-a-manipulere-donald-trump-for-mulige-nye-iran-angrep/s/80-95-379323",
-      "pubDate": "2026-12-31T06:54:02+00:00",
-      "image": "http://g.api.no/obscura/API/image/r1/cue/tr_1920x1332_l_f/1798708434554/nettav/2026/12/31/5/cueres_scp-mangler_navn_Q7qRj_HxgJ0.jpg"
-    },
-    {
       "source": "Nettavisen Sport",
       "cat": "sport",
       "title": "Hjemmeseier for Zuccarellos Kings mot Maple Leafs",
       "link": "https://www.nettavisen.no/sport/hjemmeseier-for-zuccarellos-kings-mot-maple-leafs/s/80-95-379404",
       "pubDate": "2026-12-31T06:43:49+00:00",
-      "image": "http://g.api.no/obscura/API/image/r1/cue/tr_1920x1332_l_f/1798708402777/nettav/2026/12/31/6/LA+Kings%27+Mats+Zuccarello+%28til+venstre%29+i+duell+med+Morgan+Reilly+fra+Toronto+i+onsdagens+NHL-oppgj.bin"
-    },
-    {
-      "source": "Dagbladet",
-      "cat": "news",
-      "title": "Sjokket: - Tårer hver dag",
-      "link": "https://www.dagbladet.no/sport/sjokket-tarer-hver-dag/85605390",
-      "pubDate": "2026-12-31T06:41:37+00:00",
-      "image": "https://www.dagbladet.no/images/85605423.webp?imageId=85605423&width=1058&height=478&format=jpg"
-    },
-    {
-      "source": "Dagbladet",
-      "cat": "news",
-      "title": "Advarer før kongens tale: - Ikke personlig",
-      "link": "https://www.dagbladet.no/kjendis/planlegges-ned-i-minste-detalj/85498912",
-      "pubDate": "2026-12-31T06:37:00+00:00",
-      "image": "https://www.dagbladet.no/images/85500288.webp?imageId=85500288&x=0.00&y=7.50&cropw=100.00&croph=71.67&heightx=0.00&heighty=0.00&heightw=100.00&heighth=100.00&width=1058&height=478&format=jpg"
+      "image": "http://g.api.no/obscura/API/image/r1/cue/tr_1920x1332_l_f/1798737725452/nettav/2026/12/31/6/LA+Kings%27+Mats+Zuccarello+%28til+venstre%29+i+duell+med+Morgan+Reilly+fra+Toronto+i+onsdagens+NHL-oppgj.bin"
     },
     {
       "source": "NRK",
@@ -231,15 +591,7 @@
       "title": "Torsdagens Premier League-rykter",
       "link": "https://www.nettavisen.no/sport/torsdagens-premier-league-rykter/s/80-95-379347",
       "pubDate": "2026-12-31T06:18:46+00:00",
-      "image": "http://g.api.no/obscura/API/image/r1/cue/tr_1920x1332_l_f/1798708402778/nettav/2026/12/31/6/cueres_scp-mangler_navn_eZEH6qAnrU0.jpg"
-    },
-    {
-      "source": "Nettavisen",
-      "cat": "news",
-      "title": "Trump-tollen rammet Raufoss-bedrift – har lagt ned fabrikken",
-      "link": "https://www.nettavisen.no/nyheter/trump-tollen-rammet-raufoss-bedrift-har-lagt-ned-fabrikken/s/80-95-377553",
-      "pubDate": "2026-12-31T06:17:39+00:00",
-      "image": "http://g.api.no/obscura/API/image/r1/cue/tr_1920x1332_l_f/1798708434555/nettav/2026/12/30/9/Utfordrer+amerikanerne+fra+lokaler+p+Toten%3A++Skal+fles+ekslusivt.bin"
+      "image": "http://g.api.no/obscura/API/image/r1/cue/tr_1920x1332_l_f/1798737725452/nettav/2026/12/31/6/cueres_scp-mangler_navn_eZEH6qAnrU0.jpg"
     },
     {
       "source": "NRK",
@@ -255,23 +607,7 @@
       "title": "Forskere med klar tale: Her bør du legge innsatsen",
       "link": "https://www.nettavisen.no/sport/trening-viktigere-enn-sunt-kosthold-for-et-langt-liv-ifolge-ny-forskning/s/80-95-377346",
       "pubDate": "2026-12-31T05:55:54+00:00",
-      "image": "http://g.api.no/obscura/API/image/r1/cue/tr_1920x1332_l_f/1798708402778/nettav/2026/12/30/10/2P3cCLv8EYI.jpg"
-    },
-    {
-      "source": "Nettavisen",
-      "cat": "news",
-      "title": "Bussulykke i Tyrkia: Over 20 døde",
-      "link": "https://www.nettavisen.no/nyheter/bussulykke-i-tyrkia-over-20-dode-og-25-skadet/s/80-95-379341",
-      "pubDate": "2026-12-31T05:32:21+00:00",
-      "image": "http://g.api.no/obscura/API/image/r1/cue/tr_1920x1332_l_f/1798708434555/nettav/2026/12/31/5/NTB_WaHKnNhaPEc.jpg"
-    },
-    {
-      "source": "Nettavisen",
-      "cat": "news",
-      "title": "Nattens viktigste nyheter",
-      "link": "https://www.nettavisen.no/nyheter/nattens-viktigste-nyheter/s/80-95-379332",
-      "pubDate": "2026-12-31T05:13:44+00:00",
-      "image": ""
+      "image": "http://g.api.no/obscura/API/image/r1/cue/tr_1920x1332_l_f/1798737725452/nettav/2026/12/30/10/2P3cCLv8EYI.jpg"
     },
     {
       "source": "TV 2",
@@ -280,14 +616,6 @@
       "link": "https://www.tv2.no/a/19545825",
       "pubDate": "2026-12-31T05:08:47+00:00",
       "image": "https://www.cdn.tv2.no/images/?imageId=19573769&width=480"
-    },
-    {
-      "source": "Nettavisen",
-      "cat": "news",
-      "title": "USA ber amerikanere vurdere å forlate Cuba",
-      "link": "https://www.nettavisen.no/nyheter/usa-ber-amerikanere-vurdere-a-forlate-cuba/s/80-95-379317",
-      "pubDate": "2026-12-31T05:07:29+00:00",
-      "image": "http://g.api.no/obscura/API/image/r1/cue/tr_1920x1332_l_f/1798708434555/nettav/2026/12/31/5/USAs+ambassade+ber+amerikanere+p+Cuba+holde+en+lav+profil+og+vurder++forlate+landet.+Foto%3A+Ramon+E"
     },
     {
       "source": "NRK",
@@ -306,28 +634,12 @@
       "image": "https://akamai.vgc.no/v2/images/f05a1ff1-f4a6-35c4-bc29-b062509efa89?format=auto&w=1000&s=3fb8ea3b128e0947ce06f29a77291b36032f3435"
     },
     {
-      "source": "Dagbladet",
-      "cat": "news",
-      "title": "Storavis avslører intern uenighet",
-      "link": "https://www.dagbladet.no/nyheter/sar-tvil-om-begrunnelsen/85605632",
-      "pubDate": "2026-12-31T04:20:35+00:00",
-      "image": "https://www.dagbladet.no/images/85602574.webp?imageId=85602574&x=0.00&y=0.00&cropw=100.00&croph=100.00&heightx=0.00&heighty=0.00&heightw=100.00&heighth=100.00&width=1058&height=478&format=jpg"
-    },
-    {
       "source": "NRK",
       "cat": "news",
       "title": "Minst syv biler brant ved bilbutikk i Trondheim",
       "link": "https://www.nrk.no/nyheter/minst-syv-biler-brant-ved-bilbutikk-i-trondheim-1.18099101",
       "pubDate": "2026-12-31T03:56:02+00:00",
       "image": "https://gfx.nrk.no/X8C7866KElfPfYbxfRiocwtpQrr9obQLQ3Y__pHDVjhg.jpg"
-    },
-    {
-      "source": "Dagbladet",
-      "cat": "news",
-      "title": "Iran-melding: - Mer klare for krig enn noensinne",
-      "link": "https://www.dagbladet.no/nyheter/trump-vurderer-nye-angrep-mot-iran/85605620",
-      "pubDate": "2026-12-31T02:40:42+00:00",
-      "image": "https://www.dagbladet.no/images/85605663.webp?imageId=85605663&width=1058&height=478&format=jpg"
     },
     {
       "source": "NRK",
@@ -375,7 +687,7 @@
       "title": "Ville Liverpool-scener: «Glemt» helt sikret snuoperasjon",
       "link": "https://www.nettavisen.no/sport/glemt-liverpool-helt-snudde-i-ellevill-snuoperasjon/s/80-95-379152",
       "pubDate": "2026-12-30T22:17:40+00:00",
-      "image": "http://g.api.no/obscura/API/image/r1/cue/tr_1920x1332_l_f/1798708402778/nettav/2026/12/30/22/chiesa+scoring.jpg"
+      "image": "http://g.api.no/obscura/API/image/r1/cue/tr_1920x1332_l_f/1798737725452/nettav/2026/12/30/22/chiesa+scoring.jpg"
     },
     {
       "source": "TV 2 Sport",
@@ -386,20 +698,12 @@
       "image": "https://www.cdn.tv2.no/images/?imageId=19574181&panow=52&panoh=37.28&panox=5.6&panoy=27.07&heighth=61.29&heighty=18.63&heightx=12.14&heightw=25.43&width=480"
     },
     {
-      "source": "Dagbladet",
-      "cat": "news",
-      "title": "Snudde kampen: - Fryktelig bittert",
-      "link": "https://www.dagbladet.no/sport/snudde-kampen-fryktelig-bittert/85605470",
-      "pubDate": "2026-12-30T22:16:36+00:00",
-      "image": "https://www.dagbladet.no/images/85605514.webp?imageId=85605514&x=0.00&y=0.00&cropw=100.00&croph=100.00&heightx=0.00&heighty=0.00&heightw=100.00&heighth=100.00&width=1058&height=478&format=jpg"
-    },
-    {
       "source": "Nettavisen Sport",
       "cat": "sport",
       "title": "Anastasia (23) har kapret legenden (50)",
       "link": "https://www.nettavisen.no/sport/anastasia-23-har-kapret-legenden-50/s/80-95-342886",
       "pubDate": "2026-12-30T22:15:00+00:00",
-      "image": "http://g.api.no/obscura/API/image/r1/cue/tr_1920x1332_l_f/1798708402778/nettav/2026/12/16/10/anastasia.jpg"
+      "image": "http://g.api.no/obscura/API/image/r1/cue/tr_1920x1332_l_f/1798737725453/nettav/2026/12/16/10/anastasia.jpg"
     },
     {
       "source": "TV 2",
@@ -410,44 +714,12 @@
       "image": "https://www.cdn.tv2.no/images/?imageId=19573725&panox=0&panoy=5.83&panow=100&panoh=71.67&width=480"
     },
     {
-      "source": "Dagbladet",
-      "cat": "news",
-      "title": "Spår alvorlig utvikling: - Roper alarm nå",
-      "link": "https://www.dagbladet.no/nyheter/spar-alvorlig-utvikling-roper-alarm-na/85556802",
-      "pubDate": "2026-12-30T21:55:37+00:00",
-      "image": "https://www.dagbladet.no/images/85515383.webp?imageId=85515383&x=0.00&y=0.00&cropw=100.00&croph=100.00&heightx=0.00&heighty=0.00&heightw=100.00&heighth=100.00&width=1058&height=478&format=jpg"
-    },
-    {
       "source": "Nettavisen Sport",
       "cat": "sport",
       "title": "Nytt tap for U20-landslaget i VM",
       "link": "https://www.nettavisen.no/sport/nytt-tap-for-u20-landslaget-i-vm-ma-spille-nedrykkskamp/s/80-95-379164",
       "pubDate": "2026-12-30T21:39:17+00:00",
-      "image": "http://g.api.no/obscura/API/image/r1/cue/tr_1920x1332_l_f/1798708402778/nettav/2026/12/30/21/+The+Canad.bin"
-    },
-    {
-      "source": "Nettavisen Sport",
-      "cat": "sport",
-      "title": "Arsenal snudde til seier mot Fulham",
-      "link": "https://www.nettavisen.no/sport/arsenal-snudde-til-seier-mot-fulham/s/80-95-379146",
-      "pubDate": "2026-12-30T21:25:20+00:00",
-      "image": "http://g.api.no/obscura/API/image/r1/cue/tr_1920x1332_l_f/1798708402779/nettav/2026/12/30/21/+NTB.bin"
-    },
-    {
-      "source": "Nettavisen Sport",
-      "cat": "sport",
-      "title": "United endte ekstrem marerittrekke: Første på 100 uker",
-      "link": "https://www.nettavisen.no/sport/united-endte-ekstrem-marerittrekke-forste-pa-100-uker/s/80-95-379008",
-      "pubDate": "2026-12-30T21:22:22+00:00",
-      "image": "http://g.api.no/obscura/API/image/r1/cue/tr_1920x1332_l_f/1798708402779/nettav/2026/12/30/20/united-rekke.jpg"
-    },
-    {
-      "source": "Dagbladet",
-      "cat": "news",
-      "title": "Ekspert freser",
-      "link": "https://www.dagbladet.no/sport/teatralsk/85605199",
-      "pubDate": "2026-12-30T21:21:12+00:00",
-      "image": "https://www.dagbladet.no/images/85605285.webp?imageId=85605285&x=0.00&y=0.00&cropw=100.00&croph=100.00&heightx=0.00&heighty=0.00&heightw=100.00&heighth=100.00&width=1058&height=478&format=jpg"
+      "image": "http://g.api.no/obscura/API/image/r1/cue/tr_1920x1332_l_f/1798737725453/nettav/2026/12/30/21/+The+Canad.bin"
     },
     {
       "source": "NRK",
@@ -466,36 +738,12 @@
       "image": ""
     },
     {
-      "source": "Nettavisen Sport",
-      "cat": "sport",
-      "title": "Rolfsrud om NRK-exiten: – Har fått henvendelser",
-      "link": "https://www.nettavisen.no/sport/ole-rolfsrud-slutter-i-nrk-avslorer-jobbtilbud-etter-siste-sending/v/80-95-379116",
-      "pubDate": "2026-12-30T21:11:39+00:00",
-      "image": "http://g.api.no/obscura/API/image/r1/cue/tr_1920x1332_l_f/1798708402779/nettav/2026/12/30/21/rolfsrud+bredde.jpg"
-    },
-    {
       "source": "TV 2",
       "cat": "news",
       "title": "– Det så jeg ikke komme",
       "link": "https://www.tv2.no/a/19555735",
       "pubDate": "2026-12-30T21:03:03+00:00",
       "image": "https://www.cdn.tv2.no/images/?imageId=18562529&heightw=41.43&heighth=100&heighty=0&heightx=8.92&width=480"
-    },
-    {
-      "source": "Nettavisen Sport",
-      "cat": "sport",
-      "title": "Liverpool med skrekkstart: Unggutten svarte",
-      "link": "https://www.nettavisen.no/sport/liverpool-med-marerittstart-i-trobbel/s/80-95-378930",
-      "pubDate": "2026-12-30T20:44:22+00:00",
-      "image": "http://g.api.no/obscura/API/image/r1/cue/tr_1920x1332_l_f/1798708402779/nettav/2026/12/30/20/lfc+mareritt.jpg"
-    },
-    {
-      "source": "Dagbladet",
-      "cat": "news",
-      "title": "Vill krangel om bæreposer: - Norges største idiot",
-      "link": "https://www.dagbladet.no/nyheter/vill-krangel-om-baereposer-norges-storste-idiot/85603401",
-      "pubDate": "2026-12-30T20:16:35+00:00",
-      "image": "https://www.dagbladet.no/images/85603410.webp?imageId=85603410&x=0.00&y=17.64&cropw=100.00&croph=35.83&heightx=0.00&heighty=0.00&heightw=82.38&heighth=100.00&width=1058&height=478&format=jpg"
     },
     {
       "source": "TV 2 Sport",
@@ -514,30 +762,6 @@
       "image": "https://www.cdn.tv2.no/images/?imageId=19488141&panow=100&panoh=35.83&panoy=31.53&panox=0&width=480"
     },
     {
-      "source": "Dagbladet",
-      "cat": "news",
-      "title": "Var ingen tvil",
-      "link": "https://www.dagbladet.no/meninger/kong-stale-av-grue-samler-norge/85602911",
-      "pubDate": "2026-12-30T20:06:13+00:00",
-      "image": "https://www.dagbladet.no/images/85602938.webp?imageId=85602938&width=1058&height=478&format=jpg"
-    },
-    {
-      "source": "Dagbladet",
-      "cat": "news",
-      "title": "- Egoistisk og utakknemlig",
-      "link": "https://www.dagbladet.no/sport/apner-opp-kjente-pa-en-ekstrem-tomhet/85583725",
-      "pubDate": "2026-12-30T20:05:47+00:00",
-      "image": "https://www.dagbladet.no/images/85605410.webp?imageId=85605410&width=1058&height=478&format=jpg"
-    },
-    {
-      "source": "Nettavisen Sport",
-      "cat": "sport",
-      "title": "United-drømmestart: Kapteinen slaktes",
-      "link": "https://www.nettavisen.no/sport/united-drommestart-kapteinen-slaktes/s/80-95-378924",
-      "pubDate": "2026-12-30T20:04:20+00:00",
-      "image": "http://g.api.no/obscura/API/image/r1/cue/tr_1920x1332_l_f/1798708402779/nettav/2026/12/30/19/Rashford+3.jpg"
-    },
-    {
       "source": "NRK",
       "cat": "news",
       "title": "Nesten hele Kyiv uten strøm",
@@ -552,14 +776,6 @@
       "link": "https://www.tv2.no/a/19572603",
       "pubDate": "2026-12-30T19:31:39+00:00",
       "image": "https://www.cdn.tv2.no/images/?imageId=19572751&panoh=92.68&panoy=4.25&panox=0&panow=100&heightw=100&heighty=4.25&heighth=92.68&heightx=0&width=480"
-    },
-    {
-      "source": "Nettavisen Sport",
-      "cat": "sport",
-      "title": "Arsenal-alarm i England: – Urovekkende",
-      "link": "https://www.nettavisen.no/sport/arsenal-alarm-i-england-urovekkende/s/80-95-371479",
-      "pubDate": "2026-12-30T19:14:13+00:00",
-      "image": "http://g.api.no/obscura/API/image/r1/cue/tr_1920x1332_l_f/1798708402779/nettav/2026/12/29/10/NTB_OBqh7Km1-tc.jpg"
     },
     {
       "source": "E24",
@@ -584,222 +800,6 @@
       "link": "https://www.tv2.no/a/19573199",
       "pubDate": "2026-12-30T18:55:50+00:00",
       "image": "https://www.cdn.tv2.no/images/?imageId=19573493&panoy=10.79&panow=100&panoh=40.95&panox=0&heighty=7.62&heightx=0&heightw=100&heighth=65.15&width=480"
-    },
-    {
-      "source": "TV 2",
-      "cat": "news",
-      "title": "Ekspertene om Russland: – Råtner fra innsiden",
-      "link": "https://www.tv2.no/a/19572898",
-      "pubDate": "2026-12-30T18:54:14+00:00",
-      "image": "https://www.cdn.tv2.no/images/?imageId=19534062&panow=100&panoh=100&panoy=0&panox=0&heighty=0&heightx=0&heightw=100&heighth=100&width=480"
-    },
-    {
-      "source": "TV 2",
-      "cat": "news",
-      "title": "Kim fordømmer USA – så svarer han om følelsene for Trump",
-      "link": "https://www.tv2.no/a/19573389",
-      "pubDate": "2026-12-30T18:32:31+00:00",
-      "image": "https://www.cdn.tv2.no/images/?imageId=19573424&panoh=100&panoy=0&panox=0&panow=99.51&heightw=99.51&heighth=100&heightx=0&heighty=0&width=480"
-    },
-    {
-      "source": "E24",
-      "cat": "money",
-      "title": "Fyrverkeri: – Ser veldig lovende ut",
-      "link": "https://e24.no/naeringsliv/i/lMzqE3/fyrverkeri-ser-veldig-lovende-ut?utm_medium=rss",
-      "pubDate": "2026-12-30T18:20:22+00:00",
-      "image": "https://akamai.vgc.no/v2/images/a24ead57-968b-38e2-8ed5-e8d6e436f0c3?format=auto&w=1000&s=b85f57165598519f07267cea9b8c823cdc563d9b"
-    },
-    {
-      "source": "Nettavisen Sport",
-      "cat": "sport",
-      "title": "Slår tilbake mot United-legendene",
-      "link": "https://www.nettavisen.no/sport/paul-pogba-slar-tilbake-mot-united-legendene/s/80-95-376207",
-      "pubDate": "2026-12-30T18:01:04+00:00",
-      "image": "http://g.api.no/obscura/API/image/r1/cue/tr_1920x1332_l_f/1798708402780/nettav/2026/12/29/18/Paul+Pogba.jpg"
-    },
-    {
-      "source": "TV 2 Sport",
-      "cat": "sport",
-      "title": "Politiet nektet VIF-fans å dra til Hamar: – Ganske hårreisende",
-      "link": "https://www.tv2.no/a/19573870",
-      "pubDate": "2026-12-30T17:52:43+00:00",
-      "image": "https://www.cdn.tv2.no/images/?imageId=19573885&panox=10.64&panow=76&panoh=54.43&panoy=14.46&heightw=41.43&heighty=0&heightx=24.52&heighth=100&width=480"
-    },
-    {
-      "source": "Nettavisen Sport",
-      "cat": "sport",
-      "title": "11-åring sjokkerte i lynsjakk-VM – tapte finalen",
-      "link": "https://www.nettavisen.no/sport/11-aring-sjokkerte-i-lynsjakk-vm-tapte-finalen/s/80-95-378816",
-      "pubDate": "2026-12-30T17:31:45+00:00",
-      "image": "http://g.api.no/obscura/API/image/r1/cue/tr_1920x1332_l_f/1798708402780/nettav/2026/12/30/17/NTB_0pX7thBkRa0.jpg"
-    },
-    {
-      "source": "TV 2",
-      "cat": "news",
-      "title": "– Det er noen skremmende trekk nå",
-      "link": "https://www.tv2.no/a/19573771",
-      "pubDate": "2026-12-30T17:03:48+00:00",
-      "image": "https://www.cdn.tv2.no/images/?imageId=19573778&panox=0&panow=99.39&panoh=100&panoy=0&heighty=0&heightx=0&heightw=99.39&heighth=100&width=480"
-    },
-    {
-      "source": "TV 2 Sport",
-      "cat": "sport",
-      "title": "Melding til NRK-profil på direkten",
-      "link": "https://www.tv2.no/a/19573294",
-      "pubDate": "2026-12-30T15:59:57+00:00",
-      "image": "https://www.cdn.tv2.no/images/?imageId=19569421&panox=21.78&panoy=13.52&panow=64&panoh=45.91&heightx=35.99&heightw=41.43&heighth=100&heighty=0&width=480"
-    },
-    {
-      "source": "TV 2",
-      "cat": "news",
-      "title": "Jan (74) har sett utviklingen i over 30 år: – Aldri vært verre",
-      "link": "https://www.tv2.no/a/19571255",
-      "pubDate": "2026-12-30T15:56:41+00:00",
-      "image": "https://www.cdn.tv2.no/images/?imageId=19571913&panox=0&panow=100&panoh=100&panoy=0&heighty=0&heightx=0&heightw=100&heighth=100&width=480"
-    },
-    {
-      "source": "NRK",
-      "cat": "news",
-      "title": "Trump og Putin snakka saman om Ukraina-krigen",
-      "link": "https://www.nrk.no/nyheter/trump-og-putin-snakka-saman-om-ukraina-krigen-1.18099051",
-      "pubDate": "2026-12-30T15:29:22+00:00",
-      "image": ""
-    },
-    {
-      "source": "E24",
-      "cat": "money",
-      "title": "Slik investerer du som superrike i 2027",
-      "link": "https://e24.no/boers-og-finans/i/dJm3zJ/slik-investerer-milliardaerene-i-2027?utm_medium=rss",
-      "pubDate": "2026-12-30T14:57:58+00:00",
-      "image": "https://akamai.vgc.no/v2/images/c5d8797c-f744-3de8-842d-4d55672b9872?format=auto&w=1000&s=81f46b25d763ca8dfd7b8f5a57945361fd87f142"
-    },
-    {
-      "source": "Dagbladet",
-      "cat": "news",
-      "title": "Nytt forbud: Kan bli beslaglagt",
-      "link": "https://dinside.dagbladet.no/reise/nytt-forbud-kan-bli-beslaglagt/85598766",
-      "pubDate": "2026-12-30T14:42:23+00:00",
-      "image": "https://www.dagbladet.no/images/85604880.webp?imageId=85604880&width=1058&height=478&format=jpg"
-    },
-    {
-      "source": "TV 2",
-      "cat": "news",
-      "title": "Gutt (16) død etter skiulykke",
-      "link": "https://www.tv2.no/a/19573284",
-      "pubDate": "2026-12-30T14:36:55+00:00",
-      "image": "https://www.cdn.tv2.no/images/?imageId=19573399&panow=100&panoh=100&panoy=0&panox=0&heighty=0&heightx=0&heightw=100&heighth=100&width=480"
-    },
-    {
-      "source": "E24",
-      "cat": "money",
-      "title": "Wall Street: Falt for tredje dag på rad",
-      "link": "https://e24.no/boers-og-finans/i/pMpzEG/wall-street-aapner-opp-venter-rentesignaler?utm_medium=rss",
-      "pubDate": "2026-12-30T14:30:49+00:00",
-      "image": "https://akamai.vgc.no/v2/images/1e9f1e64-5497-3d27-b42e-b0ecfce98ce6?format=auto&w=1000&s=faa20d6e312864c3cf99df54b0213acc949c9cdb"
-    },
-    {
-      "source": "TV 2 Sport",
-      "cat": "sport",
-      "title": "Bekreftet: Eliteserien-profil klar for tyrkisk klubb",
-      "link": "https://www.tv2.no/a/19573070",
-      "pubDate": "2026-12-30T14:01:31+00:00",
-      "image": "https://www.cdn.tv2.no/images/?imageId=17448259&panow=100&panoh=71.67&panox=0&panoy=0&heightx=40.45&heightw=41.43&heighth=100&heighty=0&width=480"
-    },
-    {
-      "source": "NRK",
-      "cat": "news",
-      "title": "TV 2: En person pågrepet etter Hermes-brekket i Oslo",
-      "link": "https://www.nrk.no/nyheter/tv-2_-en-person-pagrepet-etter-hermes-brekket-i-oslo-1.18099044",
-      "pubDate": "2026-12-30T14:01:13+00:00",
-      "image": "https://gfx.nrk.no/p9Pj-gS9LOzK9zwabwuCrA6zwkzrWFspBe-V0c3DAcWg.jpg"
-    },
-    {
-      "source": "TV 2",
-      "cat": "news",
-      "title": "Person pågrepet etter ran på luksusbutikk",
-      "link": "https://www.tv2.no/a/19573230",
-      "pubDate": "2026-12-30T13:53:08+00:00",
-      "image": "https://www.cdn.tv2.no/images/?imageId=19447658&panoy=14.99&panox=0&panow=100&panoh=69.63&heightw=100&heightx=0&heighth=69.63&heighty=14.99&width=480"
-    },
-    {
-      "source": "NRK",
-      "cat": "news",
-      "title": "Skiulykke på Strandafjellet",
-      "link": "https://www.nrk.no/nyheter/skiulykke-pa-strandafjellet-1.18099037",
-      "pubDate": "2026-12-30T13:42:33+00:00",
-      "image": "https://gfx.nrk.no/Vom0Z8pxHd9BByZBwbdO0A6SMX-lVZ_Ns-1CTST1yJAQ.jpg"
-    },
-    {
-      "source": "NRK",
-      "cat": "news",
-      "title": "Russiske medier: Krigsfangeutveksling med Ukraina er i gang",
-      "link": "https://www.nrk.no/nyheter/russiske-medier_-krigsfangeutveksling-med-ukraina-er-i-gang-1.18099016",
-      "pubDate": "2026-12-30T13:14:11+00:00",
-      "image": ""
-    },
-    {
-      "source": "TV 2 Sport",
-      "cat": "sport",
-      "title": "Strøms drøm",
-      "link": "https://www.tv2.no/a/19557840",
-      "pubDate": "2026-12-30T13:13:31+00:00",
-      "image": "https://www.cdn.tv2.no/images/?imageId=19569892&panoy=0&panox=0&panow=100&panoh=100&heightw=100&heighth=100&heighty=0&heightx=0&width=480"
-    },
-    {
-      "source": "TV 2 Sport",
-      "cat": "sport",
-      "title": "Klubben bekrefter: Brasiliansk fotballkeeper funnet død etter båtulykke",
-      "link": "https://www.tv2.no/a/19573145",
-      "pubDate": "2026-12-30T12:51:51+00:00",
-      "image": "https://www.cdn.tv2.no/images/?imageId=19573176&panow=100&panoh=71.67&panox=0&panoy=0&heightw=41.43&heighth=100&heightx=41.72&heighty=0&width=480"
-    },
-    {
-      "source": "NRK",
-      "cat": "news",
-      "title": "Storebrand hadde problemer med nett- og mobilbank",
-      "link": "https://www.nrk.no/nyheter/storebrand-hadde-problemer-med-nett--og-mobilbank-1.18099015",
-      "pubDate": "2026-12-30T12:14:22+00:00",
-      "image": "https://gfx.nrk.no/JT_tNb69HnJ0y4LZqMKkhQ1xQZNKBZmOIR-_E3EsTyCQ.jpg"
-    },
-    {
-      "source": "NRK",
-      "cat": "news",
-      "title": "Tre døde i konsertopptøyer i Nigeria",
-      "link": "https://www.nrk.no/nyheter/tre-dode-i-konsertopptoyer-i-nigeria-1.18099006",
-      "pubDate": "2026-12-30T12:13:03+00:00",
-      "image": ""
-    },
-    {
-      "source": "Dagbladet",
-      "cat": "news",
-      "title": "Drama i familien: Vil gjøre sønnen arveløs",
-      "link": "https://www.dagbladet.no/sport/drama-i-schumacher-familien-vil-gjore-sonnen-arvelos/85602756",
-      "pubDate": "2026-12-30T12:11:16+00:00",
-      "image": "https://www.dagbladet.no/images/85602819.webp?imageId=85602819&x=0.00&y=0.00&cropw=100.00&croph=100.00&heightx=0.00&heighty=0.00&heightw=100.00&heighth=100.00&width=1058&height=478&format=jpg"
-    },
-    {
-      "source": "TV 2",
-      "cat": "news",
-      "title": "Parkeringsbøtene øker med over 20 prosent fra nyttår",
-      "link": "https://www.tv2.no/a/19573098",
-      "pubDate": "2026-12-30T12:10:15+00:00",
-      "image": "https://www.cdn.tv2.no/images/?imageId=19573105&panow=100&panoh=84.51&panoy=7.75&panox=0&heighty=7.75&heightx=0&heightw=100&heighth=84.51&width=480"
-    },
-    {
-      "source": "TV 2",
-      "cat": "news",
-      "title": "Elleveåring utpekt som toppleder",
-      "link": "https://www.tv2.no/a/19572806",
-      "pubDate": "2026-12-30T12:05:53+00:00",
-      "image": "https://www.cdn.tv2.no/images/?imageId=19572832&panow=100&panoh=100&panoy=0&panox=0&heighty=0&heightx=0&heightw=100&heighth=100&width=480"
-    },
-    {
-      "source": "E24",
-      "cat": "money",
-      "title": "Telefonnummer knytter narkodømt nordmann til kriminelt nettverk",
-      "link": "https://e24.no/naeringsliv/i/wd8x1P/telefonnummer-knytter-narkodoemt-nordmann-til-kriminelt-nettverk?utm_medium=rss",
-      "pubDate": "2026-12-30T12:00:31+00:00",
-      "image": "https://akamai.vgc.no/v2/images/462fe2e5-33b3-3e72-a057-a6749a730669?format=auto&w=1000&s=84108790987a5d0a9ca961e1d51821e5e556f972"
     }
   ],
   "sources": {
